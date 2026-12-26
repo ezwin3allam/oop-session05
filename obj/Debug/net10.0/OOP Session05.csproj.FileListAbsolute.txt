@@ -1,0 +1,16 @@
+D:\route\OOP Session05\bin\Debug\net10.0\OOP Session05.exe
+D:\route\OOP Session05\bin\Debug\net10.0\OOP Session05.deps.json
+D:\route\OOP Session05\bin\Debug\net10.0\OOP Session05.runtimeconfig.json
+D:\route\OOP Session05\bin\Debug\net10.0\OOP Session05.runtimeconfig.dev.json
+D:\route\OOP Session05\bin\Debug\net10.0\OOP Session05.dll
+D:\route\OOP Session05\bin\Debug\net10.0\OOP Session05.pdb
+D:\route\OOP Session05\obj\Debug\net10.0\OOP Session05.GeneratedMSBuildEditorConfig.editorconfig
+D:\route\OOP Session05\obj\Debug\net10.0\OOP Session05.AssemblyInfoInputs.cache
+D:\route\OOP Session05\obj\Debug\net10.0\OOP Session05.AssemblyInfo.cs
+D:\route\OOP Session05\obj\Debug\net10.0\OOP Session05.csproj.CoreCompileInputs.cache
+D:\route\OOP Session05\obj\Debug\net10.0\OOP Session05.dll
+D:\route\OOP Session05\obj\Debug\net10.0\refint\OOP Session05.dll
+D:\route\OOP Session05\obj\Debug\net10.0\OOP Session05.pdb
+D:\route\OOP Session05\obj\Debug\net10.0\OOP Session05.genruntimeconfig.cache
+D:\route\OOP Session05\obj\Debug\net10.0\ref\OOP Session05.dll
+D:\route\OOP Session05\obj\Debug\net10.0\OOP Sess.5DDD6442.Up2Date

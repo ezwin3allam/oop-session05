@@ -1,0 +1,61 @@
+Q1 Object Copying
+
+a) both variables point to the same object, so any change from one of them shows in the other
+
+b) no, it only copies the reference (the address of the object), a new object is only created with new or with a copy method
+
+c) copying an object makes a second separate object with the same values,
+   copying its reference only makes another variable that points to the same object
+
+
+Q2 Shallow Copy vs Deep Copy
+
+a) a new object that has the same values, but the reference type members inside it are still shared with the original
+
+b) a new object that also has its own new copies of the reference type members, so nothing is shared
+
+c) only the reference is copied, so the original and the copy point to the same inner object
+
+d) a new inner object is created for the copy, so changing it doesnt affect the original
+
+e) when u copy a shipment and want to change the address of the copy only,
+   with a shallow copy the original address would change too
+
+
+Q3 Static Members
+
+a) a static field belongs to the class itself, there is one value shared between all objects,
+   an instance field belongs to the object, so each object has its own value
+
+b) a method that belongs to the class and is called with the class name,
+   no, it cant access instance members directly, it needs an object to access them
+
+c) a constructor that initializes the static members, it has no parameters and no access modifier,
+   it runs automatically only once, before the first object is created or the first static member is used
+
+d) a class that can only have static members, no, u cant create an object from it
+
+
+Q4 Extension Methods
+
+a) a static method that adds a new method to an existing type without changing its code,
+   and its called like its a normal method of that type
+
+b) this
+
+c) inside a static class that is not nested and not generic, and the method itself must be static
+
+d) no, it can only access what is accessible from outside, like the public members
+
+
+Q5 Partial Classes and Partial Methods
+
+a) a class that is split into more than one file using partial, and the compiler combines them into one class
+
+b) to organize a big class, so each file has one responsibility, and more than one developer can work on it,
+   also to keep generated code separate from the code u write
+
+c) a method declared in one part of a partial class and implemented in the same part or another one
+
+d) if its void with no access modifier and no out parameters, the compiler removes the declaration and all the calls to it with no error,
+   but if it has an access modifier, a return type or out parameters then it must have an implementation or its a compile error
